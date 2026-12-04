@@ -1,0 +1,6 @@
+Pon aquí la canción con este nombre exacto:
+
+    cancion.mp3
+
+La página la reproduce sola al abrir el cielo y la reinicia cuando se abre la carta.
+Si el archivo no está, la página funciona igual, en silencio.
